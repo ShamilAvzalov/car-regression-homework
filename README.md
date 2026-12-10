@@ -44,4 +44,4 @@
 
 ## Приложение
 
-[Открыть Streamlit-приложение](https://car-regression-homework-3a73uhjgrjcyns6a2qvzwh.streamlit.app/)
+[Открыть Streamlit-приложение](https://car-regression-homework-jt5a8rhge97bz2fviqxtapp.streamlit.app/)
