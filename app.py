@@ -28,7 +28,9 @@ if submitted:
     st.success(f'Предсказанная цена: {price:,.0f} рупий')
 
 st.header('EDA')
-train = pd.read_csv(ROOT / 'data/cars_train.csv')
+train = pd.read_csv(
+    'https://raw.githubusercontent.com/Murcha1990/MLDS_ML_2022/main/Hometasks/HT1/cars_train.csv'
+)
 fig, axes = plt.subplots(1, 2, figsize=(11, 4))
 axes[0].hist(train['selling_price'], bins=40)
 axes[0].set(xlabel='Цена, рупии', ylabel='Число автомобилей', title='Распределение цен')
